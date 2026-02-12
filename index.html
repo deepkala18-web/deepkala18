@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Deepkala Silk Palace - Premium bridal silk sarees and lehengas in Ahmedabad. Visit our store on Ashram Road for timeless elegance and traditional craftsmanship.">
-    <meta name="keywords" content="Deepkala Silk Palace, bridal sarees Ahmedabad, silk sarees, Banarasi sarees, bridal lehengas, Ashram Road Ahmedabad, luxury silk collection">
-    <title>Deepkala Silk Palace | Premium Bridal Silk Sarees & Lehengas | Ashram Road, Ahmedabad</title>
+    <meta name="description" content="Deepkala Silk Palace - Premium bridal silk sarees in Ahmedabad. Visit our store on Ashram Road for timeless elegance and traditional craftsmanship.">
+    <meta name="keywords" content="Deepkala Silk Palace, bridal sarees Ahmedabad, silk sarees, Banarasi sarees, Ashram Road Ahmedabad, luxury silk collection">
+    <title>Deepkala Silk Palace | Premium Bridal Silk Sarees | Ashram Road, Ahmedabad</title>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,6 +80,23 @@
             color: var(--text-brown);
             text-decoration: none;
             letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+        
+        .hero-logo {
+            height: 80px;
+            width: auto;
+            object-fit: contain;
+            opacity: 0.95;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out;
         }
         
         .nav-menu {
@@ -610,6 +627,108 @@
             animation: fadeInUp 0.8s ease-out;
         }
         
+        /* Product Slide Section */
+        .product-slide-section {
+            background-color: var(--ivory);
+            padding: 5rem 2rem;
+            animation: slideDown 0.5s ease-out;
+        }
+        
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .product-slide-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+            max-width: 1400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .product-slide-header .section-title {
+            margin-bottom: 0;
+        }
+        
+        .close-product-slide {
+            background: none;
+            border: none;
+            font-size: 3rem;
+            color: var(--text-dark);
+            cursor: pointer;
+            line-height: 1;
+            padding: 0;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.3s ease, transform 0.3s ease;
+            border-radius: 50%;
+        }
+        
+        .close-product-slide:hover {
+            color: var(--gold);
+            transform: rotate(90deg);
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .product-card {
+            background-color: var(--white);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+        
+        .product-card h3 {
+            font-size: 1.3rem;
+            margin: 1.5rem 1.5rem 0.5rem;
+            color: var(--text-brown);
+            font-weight: 600;
+        }
+        
+        .product-card .price {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--gold);
+            margin: 0 1.5rem 1.5rem;
+            font-family: 'Poppins', sans-serif;
+        }
+        
         /* Responsive Design */
         @media (max-width: 968px) {
             .nav-menu {
@@ -651,6 +770,24 @@
             .section-title {
                 font-size: 2.2rem;
             }
+            
+            .logo-img {
+                height: 40px;
+            }
+            
+            .hero-logo {
+                height: 60px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .logo-img {
+                height: 40px;
+            }
+            
+            .hero-logo {
+                height: 60px;
+            }
         }
         
         @media (max-width: 600px) {
@@ -674,6 +811,20 @@
             .slider-card {
                 min-width: 280px;
             }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-slide-header {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: flex-start;
+            }
+            
+            .close-product-slide {
+                align-self: flex-end;
+            }
         }
     </style>
 </head>
@@ -681,11 +832,10 @@
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">Deepkala Silk Palace</a>
+            <a href="#" class="logo"><img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="logo-img"></a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#collections">Collections</a></li>
-                <li><a href="#bridal">Bridal</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#store">Visit Store</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -701,6 +851,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
+            <img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="hero-logo">
             <h1>Timeless Silk. Modern Elegance.</h1>
             <p>Premium bridal collections at Ashram Road, Ahmedabad</p>
             <div class="hero-buttons">
@@ -714,29 +865,38 @@
     <section class="section" id="collections">
         <h2 class="section-title">Featured Collections</h2>
         <div class="collections-grid">
-            <div class="collection-card">
-                <img src="images/deepkala-bridal.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
-                <div class="collection-label">Bridal Lehengas</div>
-            </div>
-            <div class="collection-card">
+            <div class="collection-card" data-category="banarasi">
                 <img src="images/deepkala-silk.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                 <div class="collection-label">Banarasi Sarees</div>
             </div>
-            <div class="collection-card">
+            <div class="collection-card" data-category="silk-classics">
                 <img src="images/deepkala-bridal.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                 <div class="collection-label">Silk Classics</div>
             </div>
-            <div class="collection-card">
+            <div class="collection-card" data-category="wedding">
                 <img src="images/deepkala-silk.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                 <div class="collection-label">Wedding Collection</div>
             </div>
-            <div class="collection-card">
+            <div class="collection-card" data-category="designer">
                 <img src="images/deepkala-bridal.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                 <div class="collection-label">Designer Sarees</div>
             </div>
-            <div class="collection-card">
+            <div class="collection-card" data-category="traditional">
                 <img src="images/deepkala-silk.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                 <div class="collection-label">Traditional Wear</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Slide Section -->
+    <section class="product-slide-section" id="productSlide" style="display: none;">
+        <div class="section">
+            <div class="product-slide-header">
+                <h2 class="section-title" id="productSlideTitle">Collection Products</h2>
+                <button class="close-product-slide" id="closeProductSlide" aria-label="Close">×</button>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be dynamically inserted here -->
             </div>
         </div>
     </section>
@@ -763,35 +923,28 @@
                     <img src="images/deepkala-hero.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                     <div class="slider-card-content">
                         <h3>Royal Banarasi</h3>
-                        <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Royal%20Banarasi%20collection" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
-                    </div>
-                </div>
-                <div class="slider-card">
-                    <img src="images/deepkala-bridal.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
-                    <div class="slider-card-content">
-                        <h3>Bridal Lehenga Set</h3>
-                        <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Bridal%20Lehenga%20Set" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+                        <a href="https://wa.me/919925004435?text=Hi,%20I'm%20interested%20in%20Royal%20Banarasi%20collection" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
                     </div>
                 </div>
                 <div class="slider-card">
                     <img src="images/deepkala-silk.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                     <div class="slider-card-content">
                         <h3>Silk Designer Saree</h3>
-                        <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Silk%20Designer%20Saree" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+                        <a href="https://wa.me/919925004435?text=Hi,%20I'm%20interested%20in%20Silk%20Designer%20Saree" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
                     </div>
                 </div>
                 <div class="slider-card">
                     <img src="images/deepkala-hero.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                     <div class="slider-card-content">
                         <h3>Wedding Collection</h3>
-                        <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Wedding%20Collection" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+                        <a href="https://wa.me/919925004435?text=Hi,%20I'm%20interested%20in%20Wedding%20Collection" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
                     </div>
                 </div>
                 <div class="slider-card">
                     <img src="images/deepkala-bridal.jpg" alt="Deepkala Silk Palace Bridal Collection Ahmedabad">
                     <div class="slider-card-content">
                         <h3>Traditional Silk</h3>
-                        <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Traditional%20Silk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
+                        <a href="https://wa.me/919925004435?text=Hi,%20I'm%20interested%20in%20Traditional%20Silk" class="btn btn-whatsapp" target="_blank">Enquire on WhatsApp</a>
                     </div>
                 </div>
             </div>
@@ -802,7 +955,7 @@
     <section class="section about" id="about">
         <h2 class="section-title">Our Heritage</h2>
         <div class="about-content">
-            <p>Deepkala Silk Palace stands as a trusted destination for premium bridal and silk fashion in Ahmedabad. With years of expertise in traditional craftsmanship, we bring you the finest collections of Banarasi sarees, bridal lehengas, and designer silk wear.</p>
+            <p>Deepkala Silk Palace stands as a trusted destination for premium bridal and silk fashion in Ahmedabad. With years of expertise in traditional craftsmanship, we bring you the finest collections of Banarasi sarees and designer silk wear.</p>
             <p>Our commitment to quality and authenticity has made us a preferred choice for brides and fashion enthusiasts across Gujarat. Each piece reflects our dedication to preserving traditional artistry while embracing modern elegance.</p>
             <p>Visit our store on Ashram Road to experience the luxury of authentic silk craftsmanship and personalized service that makes every purchase special.</p>
         </div>
@@ -824,7 +977,7 @@
                 Monday - Saturday: 10:00 AM - 8:00 PM<br>
                 Sunday: 11:00 AM - 7:00 PM</p>
                 <p><strong>Contact:</strong><br>
-                Phone: +91 98765 43210<br>
+                Phone: <a href="tel:+919925004435">9925004435</a><br>
                 Email: info@deepkalasilkpalace.com</p>
                 <a href="https://www.google.com/maps/dir/?api=1&destination=Ashram+Road,+Ahmedabad" class="btn btn-primary" target="_blank" style="margin-top: 1.5rem;">Get Directions</a>
             </div>
@@ -837,7 +990,7 @@
         <div class="testimonials-grid">
             <div class="testimonial-card">
                 <div class="testimonial-stars">★★★★★</div>
-                <p class="testimonial-text">"Absolutely stunning collection! Found the perfect bridal lehenga for my wedding. The quality and craftsmanship exceeded all expectations."</p>
+                <p class="testimonial-text">"Absolutely stunning collection! Found the perfect bridal saree for my wedding. The quality and craftsmanship exceeded all expectations."</p>
                 <p class="testimonial-author">— Priya Shah</p>
             </div>
             <div class="testimonial-card">
@@ -895,14 +1048,13 @@
                 <h3>Quick Links</h3>
                 <a href="#home">Home</a>
                 <a href="#collections">Collections</a>
-                <a href="#bridal">Bridal</a>
                 <a href="#about">About</a>
                 <a href="#store">Visit Store</a>
             </div>
             <div class="footer-section">
                 <h3>Contact</h3>
                 <p>Ashram Road, Ahmedabad<br>Gujarat, India</p>
-                <p>Phone: +91 98765 43210</p>
+                <p>Phone: <a href="tel:+919925004435">9925004435</a></p>
                 <p>Email: info@deepkalasilkpalace.com</p>
             </div>
             <div class="footer-section">
@@ -978,6 +1130,123 @@
         // Observe all sections
         document.querySelectorAll('.section, .collection-card, .slider-card, .testimonial-card').forEach(el => {
             observer.observe(el);
+        });
+
+        // Product Slide Functionality
+        const productData = {
+            'banarasi': {
+                title: 'Banarasi Sarees',
+                products: [
+                    { name: 'Classic Banarasi Gold', price: '₹22,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Red Zari Banarasi', price: '₹28,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Royal Silk Banarasi', price: '₹31,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Bridal Banarasi Special', price: '₹40,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Heritage Weave Saree', price: '₹26,000', image: 'images/deepkala-silk.jpg' }
+                ]
+            },
+            'silk-classics': {
+                title: 'Silk Classics',
+                products: [
+                    { name: 'Premium Silk Classic', price: '₹35,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Elegant Silk Collection', price: '₹42,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Traditional Silk Classic', price: '₹38,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Luxury Silk Ensemble', price: '₹45,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Heritage Silk Classic', price: '₹32,000', image: 'images/deepkala-silk.jpg' }
+                ]
+            },
+            'wedding': {
+                title: 'Wedding Collection',
+                products: [
+                    { name: 'Royal Wedding Lehenga', price: '₹85,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Bridal Wedding Set', price: '₹78,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Premium Wedding Collection', price: '₹92,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Designer Wedding Ensemble', price: '₹88,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Traditional Wedding Set', price: '₹72,000', image: 'images/deepkala-bridal.jpg' }
+                ]
+            },
+            'designer': {
+                title: 'Designer Sarees',
+                products: [
+                    { name: 'Contemporary Designer Saree', price: '₹48,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Modern Designer Collection', price: '₹52,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Luxury Designer Saree', price: '₹55,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Exclusive Designer Piece', price: '₹60,000', image: 'images/deepkala-silk.jpg' },
+                    { name: 'Premium Designer Saree', price: '₹45,000', image: 'images/deepkala-silk.jpg' }
+                ]
+            },
+            'traditional': {
+                title: 'Traditional Wear',
+                products: [
+                    { name: 'Heritage Traditional Set', price: '₹38,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Classic Traditional Wear', price: '₹35,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Authentic Traditional Collection', price: '₹42,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Premium Traditional Ensemble', price: '₹40,000', image: 'images/deepkala-bridal.jpg' },
+                    { name: 'Elegant Traditional Set', price: '₹36,000', image: 'images/deepkala-bridal.jpg' }
+                ]
+            }
+        };
+
+        const productSlideSection = document.getElementById('productSlide');
+        const productGrid = document.getElementById('productGrid');
+        const productSlideTitle = document.getElementById('productSlideTitle');
+        const closeProductSlide = document.getElementById('closeProductSlide');
+        const collectionCards = document.querySelectorAll('.collection-card');
+
+        function displayProducts(category) {
+            const categoryData = productData[category];
+            if (!categoryData) return;
+
+            // Update title
+            productSlideTitle.textContent = categoryData.title;
+
+            // Clear existing products
+            productGrid.innerHTML = '';
+
+            // Add products
+            categoryData.products.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    <img src="${product.image}" alt="Deepkala ${product.name} Ahmedabad">
+                    <h3>${product.name}</h3>
+                    <p class="price">${product.price}</p>
+                `;
+                productGrid.appendChild(productCard);
+            });
+
+            // Show product slide section
+            productSlideSection.style.display = 'block';
+            
+            // Smooth scroll to product slide
+            setTimeout(() => {
+                const offsetTop = productSlideSection.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }, 100);
+        }
+
+        function closeProductSlideHandler() {
+            productSlideSection.style.display = 'none';
+        }
+
+        // Add click listeners to collection cards
+        collectionCards.forEach(card => {
+            card.addEventListener('click', function() {
+                const category = this.getAttribute('data-category');
+                displayProducts(category);
+            });
+        });
+
+        // Close button handler
+        closeProductSlide.addEventListener('click', closeProductSlideHandler);
+
+        // Close on escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && productSlideSection.style.display === 'block') {
+                closeProductSlideHandler();
+            }
         });
     </script>
 </body>

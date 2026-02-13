@@ -88,6 +88,32 @@
             height: 60px;
             width: auto;
             object-fit: contain;
+            background: transparent;
+        }
+        
+        .logo-img[src=""],
+        .logo-img:not([src]),
+        .logo-img[src*="deepkala"] {
+            background: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-brown);
+            padding: 0 1rem;
+        }
+        
+        .logo-img[src=""]:after,
+        .logo-img:not([src]):after,
+        .logo-img[onerror*="display"]:after {
+            content: 'Deepkala Silk Palace';
+            color: var(--text-brown);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: block;
         }
         
         .hero-logo {
@@ -97,6 +123,33 @@
             opacity: 0.95;
             margin-bottom: 2rem;
             animation: fadeInUp 1s ease-out;
+            background: transparent;
+        }
+        
+        .hero-logo[src=""],
+        .hero-logo:not([src]),
+        .hero-logo[src*="deepkala"] {
+            background: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--white);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero-logo[src=""]:after,
+        .hero-logo:not([src]):after,
+        .hero-logo[onerror*="display"]:after {
+            content: 'Deepkala Silk Palace';
+            color: var(--white);
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            display: block;
         }
         
         .nav-menu {
@@ -156,9 +209,24 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('images/deepkala-hero.jpg') center/cover no-repeat;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), 
+                        url('images/deepkala-hero.jpg') center/cover no-repeat,
+                        linear-gradient(135deg, #2C2416 0%, #3D2E1F 50%, #2C2416 100%);
             text-align: center;
             color: var(--white);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 30% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+            pointer-events: none;
         }
         
         .hero-content {
@@ -277,6 +345,26 @@
             height: 100%;
             object-fit: cover;
             transition: transform 0.5s ease;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--ivory) 50%, var(--gold) 100%);
+        }
+        
+        .collection-card img[src=""],
+        .collection-card img:not([src]),
+        .collection-card img[src*="deepkala"] {
+            background: linear-gradient(135deg, #F5F1E8 0%, #FAF8F3 30%, #D4AF37 70%, #B8941F 100%);
+            position: relative;
+        }
+        
+        .collection-card img[src=""]:after,
+        .collection-card img:not([src]):after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(212, 175, 55, 0.1) 10px, rgba(212, 175, 55, 0.1) 20px);
         }
         
         .collection-card:hover img {
@@ -316,6 +404,13 @@
             object-fit: cover;
             border-radius: 4px;
             box-shadow: 0 10px 30px var(--shadow);
+            background: linear-gradient(135deg, var(--ivory) 0%, var(--cream) 50%, var(--gold) 100%);
+        }
+        
+        .showcase-image[src=""],
+        .showcase-image:not([src]),
+        .showcase-image[src*="deepkala"] {
+            background: linear-gradient(135deg, #FAF8F3 0%, #F5F1E8 30%, #D4AF37 70%, #B8941F 100%);
         }
         
         .showcase-text h2 {
@@ -388,6 +483,13 @@
             width: 100%;
             height: 400px;
             object-fit: cover;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--ivory) 50%, var(--gold) 100%);
+        }
+        
+        .slider-card img[src=""],
+        .slider-card img:not([src]),
+        .slider-card img[src*="deepkala"] {
+            background: linear-gradient(135deg, #F5F1E8 0%, #FAF8F3 30%, #D4AF37 70%, #B8941F 100%);
         }
         
         .slider-card-content {
@@ -523,6 +625,13 @@
             height: 100%;
             object-fit: cover;
             transition: transform 0.5s ease;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--ivory) 50%, var(--gold) 100%);
+        }
+        
+        .instagram-item img[src=""],
+        .instagram-item img:not([src]),
+        .instagram-item img[src*="deepkala"] {
+            background: linear-gradient(135deg, #F5F1E8 0%, #FAF8F3 30%, #D4AF37 70%, #B8941F 100%);
         }
         
         .instagram-item:hover img {
@@ -708,6 +817,13 @@
             height: 350px;
             object-fit: cover;
             transition: transform 0.5s ease;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--ivory) 50%, var(--gold) 100%);
+        }
+        
+        .product-card img[src=""],
+        .product-card img:not([src]),
+        .product-card img[src*="deepkala"] {
+            background: linear-gradient(135deg, #F5F1E8 0%, #FAF8F3 30%, #D4AF37 70%, #B8941F 100%);
         }
         
         .product-card:hover img {
@@ -832,7 +948,7 @@
     <!-- Navbar -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo"><img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="logo-img"></a>
+            <a href="#" class="logo"><img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="logo-img" onerror="this.style.display='none';"></a>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#collections">Collections</a></li>
@@ -851,7 +967,7 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="hero-logo">
+            <img src="images/deepkala-logo.jpg" alt="Ashram Road Deepkala Silk Palace Trusted Since 1983" class="hero-logo" onerror="this.style.display='none';">
             <h1>Timeless Silk. Modern Elegance.</h1>
             <p>Premium bridal collections at Ashram Road, Ahmedabad</p>
             <div class="hero-buttons">
@@ -1206,8 +1322,9 @@
             categoryData.products.forEach(product => {
                 const productCard = document.createElement('div');
                 productCard.className = 'product-card';
+                const imagePath = product.image;
                 productCard.innerHTML = `
-                    <img src="${product.image}" alt="Deepkala ${product.name} Ahmedabad">
+                    <img src="${imagePath}" alt="Deepkala ${product.name} Ahmedabad" onerror="this.style.display='none';">
                     <h3>${product.name}</h3>
                     <p class="price">${product.price}</p>
                 `;
@@ -1248,6 +1365,51 @@
                 closeProductSlideHandler();
             }
         });
+
+        // Image Error Handling - Graceful Fallbacks
+        function handleImageErrors() {
+            const allImages = document.querySelectorAll('img');
+            
+            allImages.forEach(img => {
+                img.addEventListener('error', function() {
+                    // Handle logo images specially
+                    if (this.classList.contains('logo-img')) {
+                        this.style.display = 'none';
+                        if (!this.parentElement.querySelector('.logo-text-fallback')) {
+                            const fallback = document.createElement('span');
+                            fallback.className = 'logo-text-fallback';
+                            fallback.textContent = 'Deepkala Silk Palace';
+                            fallback.style.fontFamily = "'Playfair Display', serif";
+                            fallback.style.fontSize = '1.8rem';
+                            fallback.style.fontWeight = '700';
+                            fallback.style.color = 'var(--text-brown)';
+                            this.parentElement.appendChild(fallback);
+                        }
+                    } else if (this.classList.contains('hero-logo')) {
+                        this.style.display = 'none';
+                        if (!this.parentElement.querySelector('.hero-logo-fallback')) {
+                            const fallback = document.createElement('span');
+                            fallback.className = 'hero-logo-fallback';
+                            fallback.textContent = 'Deepkala Silk Palace';
+                            fallback.style.fontFamily = "'Playfair Display', serif";
+                            fallback.style.fontSize = '2rem';
+                            fallback.style.fontWeight = '700';
+                            fallback.style.color = 'var(--white)';
+                            fallback.style.textShadow = '2px 2px 4px rgba(0, 0, 0, 0.5)';
+                            fallback.style.marginBottom = '2rem';
+                            this.parentElement.insertBefore(fallback, this.nextSibling);
+                        }
+                    } else {
+                        // Hide broken image - CSS gradient will show through
+                        this.style.display = 'none';
+                    }
+                }, { once: true });
+            });
+        }
+        
+        // Initialize on page load
+        window.addEventListener('DOMContentLoaded', handleImageErrors);
+        setTimeout(handleImageErrors, 500);
     </script>
 </body>
 </html>
